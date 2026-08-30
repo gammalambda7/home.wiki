@@ -1,3 +1,6 @@
+*This looks like the AOL or Yahoo seen in the last century. So so old-school but works better for me!*
+
+
 # COURSES
 Check if college / local library has free access
 
