@@ -3,7 +3,7 @@
 ### Translations / Versions
 
 BibleGateway:
-[CUV](https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Simplified-CUVMPS/#booklist) /
+[CUV](https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Simplified-CUVMPS/#booklist) //
 [CCB](https://www.biblegateway.com/versions/Chinese-Contemporary-Bible-CCB/#booklist)
 
 [Parallel Plus](https://thebible.org/)
@@ -13,7 +13,7 @@ BibleGateway:
 
 
 ### Expository Teaching
-[MacArthur sermon archive](https://www.gty.org/sermons/archive?tab=scripture) /
+[MacArthur sermon archive](https://www.gty.org/sermons/archive?tab=scripture) //
 [Look At The Book](https://www.desiringgod.org/scripture/with-labs) (Piper)
 
 
@@ -29,7 +29,7 @@ BibleGateway:
 
 [TGC](https://www.thegospelcoalition.org/)
 
-[Ask Pastor John](https://www.desiringgod.org/ask-pastor-john) /
+[Ask Pastor John](https://www.desiringgod.org/ask-pastor-john) //
 [Solid Joy](https://www.desiringgod.org/solid-joys)
 
 ### Books
