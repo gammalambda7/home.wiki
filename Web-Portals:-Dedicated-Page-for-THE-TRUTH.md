@@ -1,3 +1,11 @@
+# BIBLE STUDY TOOLS
+
+[Parallel Plus](https://thebible.org/) /
+[Blue Letter Bibles](https://www.blueletterbible.org/)
+
+
+
+
 # READING
 
 ### Books
