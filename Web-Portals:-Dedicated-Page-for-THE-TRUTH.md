@@ -1,6 +1,6 @@
 # BIBLE STUDY TOOLS
 
-### Bible versions
+### Translations / Versions
 
 BibleGateway:
 [CUV](https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Simplified-CUVMPS/#booklist) /
