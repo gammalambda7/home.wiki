@@ -8,4 +8,4 @@ Check if local library has free access
 
 ## Humanity
 
-[The Great Courses](https://shop.thegreatcourses.com/)
+[The Great Courses](https://shop.thegreatcourses.com/) (Check [Hoopla](https://www.hoopladigital.com/) for access through library card)
