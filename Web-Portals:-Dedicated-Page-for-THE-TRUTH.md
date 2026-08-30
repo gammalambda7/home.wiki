@@ -1,4 +1,4 @@
-# BIBLE STUDY TOOLS
+# BIBLE STUDY
 
 ### Translations / Versions
 
