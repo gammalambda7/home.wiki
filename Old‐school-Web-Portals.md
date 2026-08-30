@@ -14,4 +14,4 @@ Check if local library has free access
 
 ### Humanity
 
-[The Great Courses](https://shop.thegreatcourses.com/) (Check [Hoopla](https://www.hoopladigital.com/) for access through library card: e.g., through my local library I got 10 monthly Hoopla credits, and 1 credit lasts 7 days with unlimited access)
+[The Great Courses](https://shop.thegreatcourses.com/) (Check [Hoopla](https://www.hoopladigital.com/) for access through library card: e.g., through my local library I got 10 monthly Hoopla credits, and 1 credit lasts 7 days for unlimited access)
