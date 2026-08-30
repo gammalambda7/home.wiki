@@ -3,7 +3,8 @@
 ## General
 
 [Coursera](https://www.coursera.org/)
+[LinkedIn Learning](https://www.linkedin.com/learning)
 
-## Checking
+## Humanity
 
 [The Great Courses](https://shop.thegreatcourses.com/)
