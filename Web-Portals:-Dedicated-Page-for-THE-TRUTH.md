@@ -13,8 +13,8 @@ BibleGateway:
 
 
 ### Expository Teaching
-[JF MacArthur sermon archive](https://www.gty.org/sermons/archive?tab=scripture) /
-[Look At The Book](https://www.desiringgod.org/scripture/with-labs) by J Piper
+[MacArthur sermon archive](https://www.gty.org/sermons/archive?tab=scripture) /
+[Look At The Book](https://www.desiringgod.org/scripture/with-labs) (Piper)
 
 
 
@@ -23,7 +23,11 @@ BibleGateway:
 
 ### Blogs and Media
 
+[ODB](https://www.odbm.org/en) ([archive](https://www.odbm.org/en/devotionals), [zh-CN](https://www.odbm.org/sc)) /
 [TGC](https://www.thegospelcoalition.org/)
+
+[Ask Pastor John](https://www.desiringgod.org/ask-pastor-john) /
+[Solid Joy](https://www.desiringgod.org/solid-joys)
 
 ### Books
 
