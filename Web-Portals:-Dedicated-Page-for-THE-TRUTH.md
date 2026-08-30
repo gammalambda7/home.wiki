@@ -12,6 +12,11 @@ BibleGateway:
 [BLB](https://www.blueletterbible.org/study.cfm) ("QUICKNAV" above the search bar for by-verse lookup)
 
 
+### Expository Teaching
+[JF MacArthur sermon archive](https://www.gty.org/sermons/archive?tab=scripture) /
+[Look At The Book](https://www.desiringgod.org/scripture/with-labs) by J Piper
+
+
 
 
 # READING
