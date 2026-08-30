@@ -9,7 +9,7 @@ BibleGateway:
 [Parallel Plus](https://thebible.org/)
 
 ### Commentaries
-[Blue Letter Bibles](https://www.blueletterbible.org/study.cfm)
+[Blue Letter Bibles](https://www.blueletterbible.org/study.cfm) (Look for "QUICKNAV" above the search bar)
 
 
 
