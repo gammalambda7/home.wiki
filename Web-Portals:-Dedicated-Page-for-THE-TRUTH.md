@@ -1,6 +1,14 @@
 # BIBLE STUDY TOOLS
 
-[Parallel Plus](https://thebible.org/) /
+### Bible versions
+
+BibleGateway:
+[CUV](https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Simplified-CUVMPS/#booklist) /
+[CCB](https://www.biblegateway.com/versions/Chinese-Contemporary-Bible-CCB/#booklist)
+
+[Parallel Plus](https://thebible.org/)
+
+### Commentaries
 [Blue Letter Bibles](https://www.blueletterbible.org/)
 
 
