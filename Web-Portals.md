@@ -1,4 +1,4 @@
-*This looks like the AOL or Yahoo seen in the last century. So so old-school but works better for me!*
+*This looks like the AOL or Yahoo directories seen in the last century. So so old-school and nosalgic!*
 
 
 # COURSES
