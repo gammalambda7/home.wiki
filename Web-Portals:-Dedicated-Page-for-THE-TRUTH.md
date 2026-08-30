@@ -9,12 +9,16 @@ BibleGateway:
 [Parallel Plus](https://thebible.org/)
 
 ### Commentaries
-[Blue Letter Bibles](https://www.blueletterbible.org/study.cfm) ("QUICKNAV" above the search bar for by-verse lookup)
+[BLB](https://www.blueletterbible.org/study.cfm) ("QUICKNAV" above the search bar for by-verse lookup)
 
 
 
 
 # READING
+
+### Blogs and Media
+
+[TGC](https://www.thegospelcoalition.org/)
 
 ### Books
 
