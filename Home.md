@@ -1,1 +1,1 @@
-Welcome to the home wiki!
+Welcome! Make yourself at home!
