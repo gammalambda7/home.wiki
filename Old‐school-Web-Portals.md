@@ -1,8 +1,9 @@
 # Courses
+Check if local library has free access
 
 ## General
 
-[Coursera](https://www.coursera.org/)
+[Coursera](https://www.coursera.org/) /
 [LinkedIn Learning](https://www.linkedin.com/learning)
 
 ## Humanity
