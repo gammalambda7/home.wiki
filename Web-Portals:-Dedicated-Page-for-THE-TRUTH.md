@@ -32,14 +32,13 @@ EN:
 
 ### Devotional
 
-[ODB](https://www.odbm.org/en) ([archive](https://www.odbm.org/en/devotionals), [zh-CN](https://www.odbm.org/sc))
+[ODB](https://www.odbm.org/en) ([archive](https://www.odbm.org/en/devotionals), [zh-CN](https://www.odbm.org/sc)) //
+[Solid Joy](https://www.desiringgod.org/solid-joys)
 
 ### Blogs and Media
 
-[TGC](https://www.thegospelcoalition.org/)
-
-[Ask Pastor John](https://www.desiringgod.org/ask-pastor-john) //
-[Solid Joy](https://www.desiringgod.org/solid-joys)
+[TGC](https://www.thegospelcoalition.org/) //
+[Ask Pastor John](https://www.desiringgod.org/ask-pastor-john) 
 
 ### Books
 
