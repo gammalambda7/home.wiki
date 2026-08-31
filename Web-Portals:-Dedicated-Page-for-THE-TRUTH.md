@@ -3,8 +3,17 @@
 ### Translations / Versions
 
 BibleGateway:
+zh-CN:
+[CCB](https://www.biblegateway.com/versions/Chinese-Contemporary-Bible-CCB/#booklist) //
 [CUV](https://www.biblegateway.com/versions/Chinese-Union-Version-Modern-Punctuation-Simplified-CUVMPS/#booklist) //
-[CCB](https://www.biblegateway.com/versions/Chinese-Contemporary-Bible-CCB/#booklist)
+[RCUV](https://www.biblegateway.com/versions/Revised-Chinese-Union-Version-Simplified-Script-Shen-Edition-RCU17SS-Bible/#booklist) //
+EN:
+[NRSVue](https://www.biblegateway.com/versions/New-Revised-Standard-Version-Updated-Edition-NRSVue-Bible/#booklist) //
+[ESV](https://www.biblegateway.com/versions/English-Standard-Version-ESV-Bible/#booklist) //
+[NASB](https://www.biblegateway.com/versions/New-American-Standard-Bible-NASB/#booklist) //
+[NKJV](https://www.biblegateway.com/versions/New-King-James-Version-NKJV-Bible/#booklist) //
+[NLT](https://www.biblegateway.com/versions/New-Living-Translation-NLT-Bible/#booklist)
+
 
 [Parallel Plus](https://thebible.org/)
 
