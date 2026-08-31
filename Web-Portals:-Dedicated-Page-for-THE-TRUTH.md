@@ -40,6 +40,6 @@ EN:
 [TGC](https://www.thegospelcoalition.org/) //
 [Ask Pastor John](https://www.desiringgod.org/ask-pastor-john) 
 
-### Books
+### E-Books
 
 [中国基督教书刊](https://chinachristianbooks.org/)
