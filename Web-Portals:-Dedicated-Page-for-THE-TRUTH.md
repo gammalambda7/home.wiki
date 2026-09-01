@@ -51,5 +51,6 @@ EN:
 
 # SUNDAY SERVICE
 
+TGC (Hldpk > [zh-CN](https://www.youtube.com/@trinitygracechurch5422/streams)) //
 Moody ([live](https://live.moodychurch.org/), [archive](https://www.moodychurch.org/watch-online/sunday-morning/)) //
 Willow Creek ([live](https://live.willowcreek.org/), [archive](https://www.willowcreek.org/watch/messages))
