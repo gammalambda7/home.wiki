@@ -1,4 +1,4 @@
-🌐 *Remember the good old days when we browsed the AOL or Yahoo directories? The portal was a last-century thing! (And soon would the traditional search engine 🔍 be old-school) Well well this old-school blogger is getting older* 👴
+🌐 *Remember the good old days when we browsed the AOL or Yahoo directories? The portal was a last-century thing! (And soon would the traditional search engine 🔍 be old-school) Well well this blogger is getting older* 👴
 
 
 # COURSES
