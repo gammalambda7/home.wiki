@@ -17,8 +17,10 @@ EN:
 
 [Parallel Plus](https://thebible.org/)
 
-### Commentaries
+### Commentaries & Tools
 [BLB](https://www.blueletterbible.org/study.cfm) ("QUICKNAV" above the search bar for by-verse lookup)
+
+[Willmington's outline](https://digitalcommons.liberty.edu/outline_chapters_bible/)
 
 
 ### Expository Teaching
