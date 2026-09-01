@@ -25,6 +25,7 @@ EN:
 
 ### Expository Teaching
 [MacArthur sermon archive](https://www.gty.org/sermons/archive?tab=scripture) //
+[Piper et al. sermons and messages](https://www.desiringgod.org/scripture/with-messages) //
 [Look At The Book](https://www.desiringgod.org/scripture/with-labs) (Piper)
 
 
