@@ -1,1 +1,1 @@
-Footer to be edited
+Still under construction. Stay tuned!
