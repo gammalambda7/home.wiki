@@ -1,4 +1,4 @@
-*Remember in the good old days when we browsed the AOL or Yahoo directories? It was a last-century thing! Well well this old-school blogger is getting older 👴*
+*Remember in the good old days when we browsed the AOL or Yahoo directories? It was a last-century thing! Well well this old-school blogger is getting older*👴
 
 
 # COURSES
