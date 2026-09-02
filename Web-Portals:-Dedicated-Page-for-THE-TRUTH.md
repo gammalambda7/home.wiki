@@ -48,7 +48,7 @@ EN:
 
 [中国基督教书刊](https://chinachristianbooks.org/)
 
-[金灯台](https://chs.goldenlampstand.org/)
+[金灯台](https://chs.goldenlampstand.org/) ([刊](https://chs.goldenlampstand.org/glb/glb.php), [书](https://chs.goldenlampstand.org/lib/lib.php))
 
 
 
