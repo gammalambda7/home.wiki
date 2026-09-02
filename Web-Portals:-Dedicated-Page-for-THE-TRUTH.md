@@ -39,14 +39,15 @@ EN:
 [ODB](https://www.odbm.org/en) ([archive](https://www.odbm.org/en/devotionals), [zh-CN](https://www.odbm.org/sc)) //
 [Solid Joy](https://www.desiringgod.org/solid-joys)
 
-### Blogs and Media
+### Blogs & Media
 
 [TGC](https://www.thegospelcoalition.org/) //
 [Ask Pastor John](https://www.desiringgod.org/ask-pastor-john) 
 
-### E-Books
+### E-Books & E-Mags
 
 [中国基督教书刊](https://chinachristianbooks.org/)
+[金灯台](https://chs.goldenlampstand.org/)
 
 
 
