@@ -18,7 +18,8 @@ EN:
 [Parallel Plus](https://thebible.org/)
 
 ### Commentaries & Tools
-[BLB](https://www.blueletterbible.org/study.cfm) ("QUICKNAV" above the search bar for by-verse lookup)
+[BLB](https://www.blueletterbible.org/study.cfm) ("QUICKNAV" above the search bar for by-verse lookup) //
+[StudyLight](https://www.studylight.org/)
 
 [Willmington's outline](https://digitalcommons.liberty.edu/outline_chapters_bible/)
 
