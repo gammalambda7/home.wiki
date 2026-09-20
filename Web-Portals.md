@@ -4,7 +4,7 @@
 # COURSES
 Check if college / local library has free access
 
-### General
+## General
 
 [Coursera](https://www.coursera.org/) /
 [LinkedIn Learning](https://www.linkedin.com/learning)
@@ -12,9 +12,13 @@ Check if college / local library has free access
 
 [The Great Courses](https://shop.thegreatcourses.com/) (Check [Hoopla](https://www.hoopladigital.com/) for access through library card: e.g., through my local library I can have 10 monthly Hoopla credits, and 1 credit lasts 7 days for unlimited access. Through Hoopla > library, appx. half of the courses in TheGreatCourses are accessible.)
 
-### Coding
+## Coding
 
-C
+### C
+
+Lecture:
+[Harvard CS50, DJ Malan](https://www.google.com)
 
 Lab:
-[Exercism C track](https://exercism.org/tracks/c)
+[Exercism C track](https://exercism.org/tracks/c) /
+[Learn-C](https://learn-c.org/)
