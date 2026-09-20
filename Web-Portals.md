@@ -26,5 +26,5 @@ Lab:
 [Learn-C](https://learn-c.org/)
 
 Text:
-K&R ([text](https://www.cs.sfu.ca/~ashriram/Courses/CS295/assets/books/C_Book_2nd.pdf), [scan](https://www.cs.emory.edu/~cheung/Courses/255/Syllabus/1-C-intro/Docs/C-book.pdf)) /
+K&R, 2nd ([text](https://www.cs.sfu.ca/~ashriram/Courses/CS295/assets/books/C_Book_2nd.pdf), [scan](https://www.cs.emory.edu/~cheung/Courses/255/Syllabus/1-C-intro/Docs/C-book.pdf)) /
 [King, 2nd](https://archive.org/details/c-programming-a-modern-approach-2nd-ed-c-89-c-99-king-by)
