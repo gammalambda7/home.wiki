@@ -24,3 +24,6 @@ Lecture:
 Lab:
 [Exercism C track](https://exercism.org/tracks/c) /
 [Learn-C](https://learn-c.org/)
+
+Text:
+K&R ([text](https://www.cs.sfu.ca/~ashriram/Courses/CS295/assets/books/C_Book_2nd.pdf), [scan](https://www.cs.emory.edu/~cheung/Courses/255/Syllabus/1-C-intro/Docs/C-book.pdf))
