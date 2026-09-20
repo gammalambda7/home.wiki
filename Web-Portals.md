@@ -11,3 +11,10 @@ Check if college / local library has free access
 
 
 [The Great Courses](https://shop.thegreatcourses.com/) (Check [Hoopla](https://www.hoopladigital.com/) for access through library card: e.g., through my local library I can have 10 monthly Hoopla credits, and 1 credit lasts 7 days for unlimited access. Through Hoopla > library, appx. half of the courses in TheGreatCourses are accessible.)
+
+### Coding
+
+C
+
+Lab:
+[Exercism C track](https://exercism.org/tracks/c)
