@@ -17,10 +17,12 @@ Check if college / local library has free access
 
 [Jiki by Exercism](https://jiki.io/)
 
+Lecture:
+Harvard CS50x, DJ Malan (On [.edu](https://pll.harvard.edu/course/cs50-introduction-computer-science), [edX](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science), YT: [2026](https://youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6), [2025](https://youtube.com/playlist?list=PLhQjrBD2T383q7Vn8QnTsVgSvyLpsqL_R))
+
 ### C
 
 Lecture:
-Harvard CS50x, DJ Malan (On [.edu](https://pll.harvard.edu/course/cs50-introduction-computer-science), [edX](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science), YT: [2026](https://youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6), [2025](https://youtube.com/playlist?list=PLhQjrBD2T383q7Vn8QnTsVgSvyLpsqL_R))
 
 Lab:
 [Exercism C track](https://exercism.org/tracks/c) /
