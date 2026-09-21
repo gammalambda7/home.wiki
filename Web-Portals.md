@@ -7,7 +7,8 @@ Check if college / local library has free access
 ## General
 
 [Coursera](https://www.coursera.org/) /
-[LinkedIn Learning](https://www.linkedin.com/learning)
+[LinkedIn Learning](https://www.linkedin.com/learning) /
+[edX](https://www.edx.org/)
 
 
 [The Great Courses](https://shop.thegreatcourses.com/) (Check [Hoopla](https://www.hoopladigital.com/) for access through library card: e.g., through my local library I can have 10 monthly Hoopla credits, and 1 credit lasts 7 days for unlimited access. Through Hoopla > library, appx. half of the courses in TheGreatCourses are accessible.)
