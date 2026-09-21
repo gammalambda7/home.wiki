@@ -20,7 +20,7 @@ Check if college / local library has free access
 ### C
 
 Lecture:
-[Harvard CS50, DJ Malan](https://www.google.com)
+Harvard CS50, DJ Malan (On [.edu](https://pll.harvard.edu/course/cs50-introduction-computer-science), [edX](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science), YT: [2026](https://youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6), [2025](https://youtube.com/playlist?list=PLhQjrBD2T383q7Vn8QnTsVgSvyLpsqL_R))
 
 Lab:
 [Exercism C track](https://exercism.org/tracks/c) /
