@@ -15,6 +15,11 @@ Check if college / local library has free access
 
 ## Coding
 
+Tutorial:
+[CSDIY](https://csdiy.wiki/) / 
+[liaoxuefeng](https://liaoxuefeng.com/)
+
+Lab:
 [Jiki by Exercism](https://jiki.io/)
 
 Lecture:
