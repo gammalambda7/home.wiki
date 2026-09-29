@@ -76,6 +76,11 @@ Portal:
 Text:
 The Linux Command Line, Shotts ([pdf](https://www.kea.nu/files/textbooks/humblesec/thelinuxcommandline.pdf); [official site](https://linuxcommand.org/))
 
+Lab:
+[cmdchallenge](https://cmdchallenge.com/) /
+[linuxsurvival](https://linuxsurvival.com/) /
+[bandit](https://overthewire.org/wargames/bandit/)
+
 Learning Platform:
 LabEx: [Learn Linux](https://labex.io/learn/linux), [Linux Journey](https://labex.io/linuxjourney)
 
