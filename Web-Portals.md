@@ -76,4 +76,7 @@ Portal:
 Text:
 The Linux Command Line, Shotts ([pdf](https://www.kea.nu/files/textbooks/humblesec/thelinuxcommandline.pdf); [official site](https://linuxcommand.org/))
 
+Tool:
+[ExplainShell](https://explainshell.com/)
+
 # CYBER*FREE*CURITY
