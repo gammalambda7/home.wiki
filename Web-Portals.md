@@ -63,5 +63,8 @@ Text:
 Tutorial:
 [Swirl](https://swirlstats.com/students.html) (Note: …is an interactive course; …needs local installation)
 
+Lecture/Video:
+[StatQuest](https://statquest.org/video_index.html)
+
 Portal:
 [digoal/R](https://github.com/digoal/R)
