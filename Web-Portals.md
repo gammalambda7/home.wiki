@@ -28,7 +28,7 @@ Tutorial:
 Learning Platform:
 [Codecademy](https://www.codecademy.com/) /
 [Sololearn](https://www.sololearn.com/) /
-[ProgrammingHub](https://programminghub.io/)
+[ProgrammingHub](https://programminghub.io/) /
 [W3CSchool](https://www.w3schools.com/) //
 [DataCamp](https://www.datacamp.com/)
 
