@@ -76,7 +76,10 @@ Portal:
 Text:
 The Linux Command Line, Shotts ([pdf](https://www.kea.nu/files/textbooks/humblesec/thelinuxcommandline.pdf); [official site](https://linuxcommand.org/))
 
-Tool:
+Learning Platform:
+LabEx: [Learn Linux](https://labex.io/learn/linux), [Linux Journey](https://labex.io/linuxjourney)
+
+Tool/Ref:
 [ExplainShell](https://explainshell.com/)
 
 # CYBER*FREE*CURITY
