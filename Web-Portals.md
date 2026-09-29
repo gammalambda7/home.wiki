@@ -57,7 +57,11 @@ King, 2nd ([PDF](https://archive.org/details/c-programming-a-modern-approach-2nd
 Text:
 [r4ds](https://r4ds.hadley.nz/) /
 [adv-r](https://adv-r.hadley.nz/) /
-[hopr](https://rstudio-education.github.io/hopr/)
+[hopr](https://rstudio-education.github.io/hopr/) /
+[artofr](https://diytranscriptomics.com/Reading/files/The%20Art%20of%20R%20Programming.pdf)
 
 Tutorial:
 [Swirl](https://swirlstats.com/students.html) (Note: …is an interactive course; …needs local installation)
+
+Portal:
+[digoal/R](https://github.com/digoal/R)
