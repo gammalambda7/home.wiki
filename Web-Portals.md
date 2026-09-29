@@ -53,7 +53,7 @@ Lab:
 
 Text:
 K&R, 2nd (PDF: [text](https://www.cs.sfu.ca/~ashriram/Courses/CS295/assets/books/C_Book_2nd.pdf), [scan](https://www.cs.emory.edu/~cheung/Courses/255/Syllabus/1-C-intro/Docs/C-book.pdf)) /
-King, 2nd ([PDF](https://archive.org/details/c-programming-a-modern-approach-2nd-ed-c-89-c-99-king-by); YT: [@michaeldems](https://youtube.com/playlist?list=PLhbKj0YqPbw4imcjgNo2u7t0e_JneS1zE))
+King, 2nd ([archive](https://archive.org/details/c-programming-a-modern-approach-2nd-ed-c-89-c-99-king-by); YT: [@michaeldems](https://youtube.com/playlist?list=PLhbKj0YqPbw4imcjgNo2u7t0e_JneS1zE))
 
 ### R
 
