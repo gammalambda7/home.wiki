@@ -53,3 +53,6 @@ King, 2nd ([PDF](https://archive.org/details/c-programming-a-modern-approach-2nd
 Text:
 [r4ds](https://r4ds.hadley.nz/) /
 [adv-r](https://adv-r.hadley.nz/)
+
+Tutorial:
+[Swirl](https://swirlstats.com/students.html) (Note: …is an interactive course; …needs local installation)
