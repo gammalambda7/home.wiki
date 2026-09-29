@@ -25,6 +25,11 @@ Tutorial:
 [CSDIY](https://csdiy.wiki/) / 
 [liaoxuefeng](https://liaoxuefeng.com/)
 
+Learning Platform:
+[Codecademy](https://www.codecademy.com/) /
+[Sololearn](https://www.sololearn.com/) /
+[ProgrammingHub](https://programminghub.io/)
+
 Lab:
 [Jiki by Exercism](https://jiki.io/)
 
