@@ -41,6 +41,8 @@ Harvard CS50x, DJ Malan (On [.edu](https://pll.harvard.edu/course/cs50-introduct
 Portal:
 [AnthologyOpenAccDataSciMat](https://anthology-of-data.science/)
 
+### Asm
+
 ### C
 
 Lecture:
@@ -74,7 +76,7 @@ Portal:
 ## Linux
 
 Text:
-The Linux Command Line, Shotts ([pdf](https://www.kea.nu/files/textbooks/humblesec/thelinuxcommandline.pdf); [official site](https://linuxcommand.org/))
+The Linux Command Line, Shotts ([pdf](https://www.kea.nu/files/textbooks/humblesec/thelinuxcommandline.pdf), [pdf](https://github.com/santosh373/Linux-Basics/blob/master/Shotts%20W.%20E.%20Jr.%20-%20The%20Linux%20Command%20Line%20-%20A%20Complete%20Introduction%20-%202012.pdf), [epub](https://github.com/santosh373/Linux-Basics/blob/master/Shotts%20W.%20E.%20Jr.%20-%20The%20Linux%20Command%20Line%20-%20A%20Complete%20Introduction%20-%202012.epub), [internet-ed](https://github.com/mehransab101/The-Linux-Command-Line_William-Shots/blob/master/The_Linux_Comand_Line_a_complete_Introduction.pdf); [official site](https://linuxcommand.org/))
 
 Lab:
 [cmdchallenge](https://cmdchallenge.com/) /
@@ -86,5 +88,8 @@ LabEx: [Learn Linux](https://labex.io/learn/linux), [Linux Journey](https://labe
 
 Tool/Ref:
 [ExplainShell](https://explainshell.com/)
+
+Portal:
+[santosh373/Linux-Basics](https://github.com/santosh373/Linux-Basics)
 
 # CYBER*FREE*CURITY
