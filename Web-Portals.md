@@ -71,5 +71,9 @@ Havard R Basics ([.edu](https://pll.harvard.edu/course/data-science-r-basics); [
 Portal:
 [digoal/R](https://github.com/digoal/R)
 
+## Linux
+
+Text:
+The Linux Command Line, Shotts ([pdf](https://www.kea.nu/files/textbooks/humblesec/thelinuxcommandline.pdf); [official site](https://linuxcommand.org/))
 
 # CYBER*FREE*CURITY
