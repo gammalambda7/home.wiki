@@ -64,7 +64,8 @@ Tutorial:
 [Swirl](https://swirlstats.com/students.html) (Note: …is an interactive course; …needs local installation)
 
 Lecture/Video:
-[StatQuest](https://statquest.org/video_index.html)
+[StatQuest](https://statquest.org/video_index.html) /
+Havard R Basics ([.edu](https://pll.harvard.edu/course/data-science-r-basics); [YT 2025](https://www.youtube.com/watch?v=g_3IKHG-rfA))
 
 Portal:
 [digoal/R](https://github.com/digoal/R)
