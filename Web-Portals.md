@@ -45,7 +45,7 @@ Portal:
 
 ### C
 
-Lecture: Refer to CS50x (mostly about C programming) /
+Lecture: Refer to [Courses\Coding\Lecture\CS50x](https://github.com/gammalambda7/home/wiki/Web-Portals#coding) (It is mostly about C programming)
 
 Lab:
 [Exercism C track](https://exercism.org/tracks/c) /
