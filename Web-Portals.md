@@ -11,7 +11,7 @@ Check if college / local library has free access
 [edX](https://www.edx.org/)
 
 
-[The Great Courses](https://shop.thegreatcourses.com/) (Check [Hoopla](https://www.hoopladigital.com/) for access through library card: e.g., through my local library I can have 10 monthly Hoopla credits, and 1 credit lasts 7 days for unlimited access. Through Hoopla > library, appx. half of the courses in TheGreatCourses are accessible.)
+[The Great Courses](https://shop.thegreatcourses.com/)    /* Check [Hoopla](https://www.hoopladigital.com/) for access through library card: e.g., through my local library I can have 10 monthly Hoopla credits, and 1 credit lasts 7 days for unlimited access. Through Hoopla > library, appx. half of the courses in TheGreatCourses are accessible. */
 
 ## Coding
 
@@ -61,7 +61,7 @@ Tool/Manual:
 ### VB
 
 IDE:
-[twinBASIC](https://twinbasic.com/) // A VB IDE still working in the 2020s. This is wild!
+[twinBASIC](https://twinbasic.com/)    /* A VB IDE still working in the 2020s. This is wild! */
 
 ### R
 
@@ -72,7 +72,7 @@ Text:
 [artofr](https://diytranscriptomics.com/Reading/files/The%20Art%20of%20R%20Programming.pdf)
 
 Tutorial:
-[Swirl](https://swirlstats.com/students.html) (Note: …is an interactive course; …needs local installation)
+[Swirl](https://swirlstats.com/students.html)    /* Note: …is an interactive course; …needs local installation */
 
 Lecture/Video:
 [StatQuest](https://statquest.org/video_index.html) /
