@@ -61,7 +61,7 @@ Tool/Manual:
 ### VB
 
 IDE:
-[twinBASIC](https://twinbasic.com/) // A VB IDE still working in 2020s. This is wild!
+[twinBASIC](https://twinbasic.com/) // A VB IDE still working in the 2020s. This is wild!
 
 ### R
 
