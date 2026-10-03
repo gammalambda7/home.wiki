@@ -58,6 +58,11 @@ King, 2nd ([archive](https://archive.org/details/c-programming-a-modern-approach
 Tool/Manual:
 [Manual-CS50](https://manual.cs50.io/)
 
+### VB
+
+IDE:
+[twinBASIC](https://twinbasic.com/) // A VB IDE still working in 2020s. This is wild!
+
 ### R
 
 Text:
