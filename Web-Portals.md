@@ -66,7 +66,7 @@ IDE:
 ### R
 
 Compiler:
-[WOA (Win11-aarch64)](https://www.r-project.org/nosvn/winutf8/aarch64/R-4-signed/) // R-4.x-aarch64 cannot be recognized by RStudio on WOA
+[WOA (Win11-aarch64)](https://www.r-project.org/nosvn/winutf8/aarch64/R-4-signed/) // R-4.x-aarch64 cannot be recognized by RStudio on WOA; works ok on Positron
 
 Text:
 [r4ds](https://r4ds.hadley.nz/) /
