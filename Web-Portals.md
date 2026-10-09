@@ -65,6 +65,9 @@ IDE:
 
 ### R
 
+Compiler:
+[WOA (Win11-aarch64)](https://www.r-project.org/nosvn/winutf8/aarch64/R-4-signed/)
+
 Text:
 [r4ds](https://r4ds.hadley.nz/) /
 [adv-r](https://adv-r.hadley.nz/) /
