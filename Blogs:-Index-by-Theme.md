@@ -1,16 +1,18 @@
-# BLOGS BY TAG / LABEL
+# BLOG INDEX
 
-### #Linux
+## Windows
 
-### #Setup
+### Windows Tweaks
 
-### #Ubuntu
+[20260923_Windows-Optimization.md](https://github.com/gammalambda7/home/blob/main/Blogs/2026/07%2B08%2B09/20260923_Windows-Optimization.md)
 
-### #Windows
+// Optimization of Windows Performance / Run Speed on Low-spec Devices
 
-[20260923_Windows-Optimization.md](https://github.com/gammalambda7/home/blob/main/Blogs/2026/07%2B08%2B09/20260923_Windows-Optimization.md) // Optimization of Windows Performance / Run Speed on Low-spec Devices
+// #Setup #Windows
 
+___
+***
 
-# ALL TAGS / LABELS
+# ALL TAGS
 
-#Linux | #Setup | #Ubuntu | #Windows
+#Setup | #Ubuntu | #Windows
