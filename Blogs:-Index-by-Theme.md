@@ -2,6 +2,8 @@
 
 ### #Linux
 
+### #Setup
+
 ### #Ubuntu
 
 ### #Windows
@@ -11,4 +13,4 @@
 
 # ALL TAGS / LABELS
 
-#Windows
+#Linux | #Setup | #Ubuntu | #Windows
