@@ -104,4 +104,8 @@ Tool/Ref:
 Portal:
 [santosh373/Linux-Basics](https://github.com/santosh373/Linux-Basics)
 
+# GenAI
+
+CS146S ([official](https://themodernsoftware.dev/))
+
 # CYBER*FREE*CURITY
