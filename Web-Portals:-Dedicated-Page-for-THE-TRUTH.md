@@ -14,6 +14,10 @@ EN:
 [NKJV](https://www.biblegateway.com/versions/New-King-James-Version-NKJV-Bible/#booklist) //
 [NLT](https://www.biblegateway.com/versions/New-Living-Translation-NLT-Bible/#booklist)
 
+audio:
+CCB ([GateWay](https://www.biblegateway.com/audio/biblica/ccb/Gen.1); [FHL](https://bible.fhl.net/new/audio_hb.php?version=4))
+pdf:
+[CCB](https://www.endianjiaohui.com/shengjing-yuedu/dangdai-yiben-shengjing)
 
 [Parallel Plus](https://thebible.org/)
 
