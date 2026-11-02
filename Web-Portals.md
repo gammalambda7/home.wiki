@@ -110,6 +110,8 @@ CS146S ([official](https://themodernsoftware.dev/))
 
 # CompTIA
 
-[Messer](https://www.professormesser.com/) / [Dion](https://www.diontraining.com/)
+[Messer](https://www.professormesser.com/) /
+[Dion](https://www.diontraining.com/) /
+[Meyers](https://totalsem.com/)
 
 # CYBER*FREE*CURITY
