@@ -8,9 +8,16 @@
 `#Setup` `#Tweak` `#Windows`
 /* Optimization of Windows Performance / Run Speed on Low-spec Devices */
 
+## Linux
+
+[20261021_Ubuntu-Setting-Up](https://github.com/gammalambda7/home/blob/main/Blogs/2026/10%2B11%2B12/20261021_Ubuntu-Setting-Up.md)
+`#Linux` `#Ubuntu` `Setup`
+//* My personal must-do after Linux system installation
+
+
 ___
 ***
 
 # ALL TAGS
 
-`#Setup` | `#Tweak` | `#Ubuntu` | `#Windows`
+`#Linux` | `#Setup` | `#Tweak` | `#Ubuntu` | `#Windows`
