@@ -11,7 +11,7 @@
 
 ### Linux > RaspberryPi
 
-[20261111_Raspberry-Pi-Desktop-OS-Configuration.md](https://github.com/gammalambda7/home/blob/main/Blogs/2026/10+11+12/20261111_Raspberry-Pi-Desktop-OS-Configuration.md)
+[20261111_Raspberry-Pi-Configuration.md](https://github.com/gammalambda7/home/blob/main/Blogs/2026/10+11+12/20261111_Raspberry-Pi-Configuration.md)
 `#RaspberryPi` `#Config` `#Setup`
 //* Configure the Raspberry Pi Desktop OS for options not in the GUI
 
