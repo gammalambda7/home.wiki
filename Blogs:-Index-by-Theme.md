@@ -6,7 +6,7 @@
 ### Linux > Cheetsheet
 
 [20261105_Linux-Package-Name-Cheat-Sheet.md](https://github.com/gammalambda7/home/blob/main/Blogs/2026/10+11+12/20261105_Linux-Package-Name-Cheat-Sheet.md)
-`#Linux` `#Package-Name`
+`#Linux` `#Package` `#Name`
 //* List of package names of common and my personal favorite programs on Linux
 
 ### Linux > RaspberryPi
@@ -26,5 +26,5 @@
 ### Windows > Tweaks
 
 [20260923_Windows-Optimization.md](https://github.com/gammalambda7/home/blob/main/Blogs/2026/07+08+09/20260923_Windows-Optimization.md)
-`#Setup` `#Tweak` `#Windows` `Tuneup`
+`#Setup` `#Tweak` `#Windows` `#Tuneup`
 //* Optimization of Windows Performance / Run Speed on Low-spec Devices
